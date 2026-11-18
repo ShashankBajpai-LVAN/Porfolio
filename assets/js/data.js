@@ -151,7 +151,7 @@ const PORTFOLIO_DATA = {
         statusColor: "#00E5FF", // Cyan
         image: "assets/images/project-1.png",
         githubUrl: "https://github.com/shashankbajpai200709-boop/Porfolioi",
-        liveUrl: "https://porfolio-shashankbajpai.vercel.app/",
+        liveUrl: "https://portfolio-shashankbajpai.vercel.app/",
         featured: true
       }
     ]
