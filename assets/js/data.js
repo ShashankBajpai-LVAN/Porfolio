@@ -124,7 +124,7 @@ const PORTFOLIO_DATA = {
         status: "Completed",
         statusColor: "#4caf50", // Green
         image: "assets/images/project-1.png",
-        githubUrl: "https://github.com/shashankbajpai200709-boop", // Replace with your real repo link
+        githubUrl: "https://github.com/ShashankBajpai-LVAN", // Replace with your real repo link
         liveUrl: "#", // Leave as "#" if no live link exists yet
         featured: true
       },
@@ -137,7 +137,7 @@ const PORTFOLIO_DATA = {
         status: "In Progress",
         statusColor: "#FF6A00", // Orange
         image: "assets/images/project-2.png",
-        githubUrl: "https://github.com/shashankbajpai200709-boop",
+        githubUrl: "https://github.com/ShashankBajpai-LVAN",
         liveUrl: "#",
         featured: true
       },
@@ -150,8 +150,21 @@ const PORTFOLIO_DATA = {
         status: "Live & Evolving",
         statusColor: "#00E5FF", // Cyan
         image: "assets/images/project-1.png",
-        githubUrl: "https://github.com/shashankbajpai200709-boop/Porfolioi",
+        githubUrl: "https://github.com/ShashankBajpai-LVAN/Porfolio/tree/main",
         liveUrl: "https://portfolio-shashankbajpai.vercel.app/",
+        featured: true
+      },
+      {
+        id: "project-4",
+        title: "CareerPilot – Career Management Workspace",
+        tagline: "Your Career Journey, Organized in One Place",
+        description: "A responsive browser-based career management workspace built with React, HTML, CSS, and Vanilla JavaScript. CareerPilot helps students manage their skills, track learning progress, organize job applications, and monitor interview preparation through an interactive dashboard. It features account-specific demo workspaces, real-time dashboard metrics, search and status filters, CRUD operations, progress tracking, and customizable light and dark themes.",
+        techStack: ["React", "JavaScript","HTML","CSS","Google Fonts"],
+        status: "Just a Demo project which can be deploy",
+        statusColor: "#A78BFA", // Purple
+        image: "assets/images/project-4.png",
+        githubUrl: "https://github.com/ShashankBajpai-LVAN/CareerPilot",
+        liveUrl: "#",
         featured: true
       }
     ]
