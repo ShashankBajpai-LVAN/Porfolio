@@ -156,7 +156,7 @@ const PORTFOLIO_DATA = {
       },
       {
         id: "project-4",
-        title: "CareerPilot",
+        title: "CareerPilot – Career Management Workspace",
         tagline: "Your Career Journey, Organized in One Place",
         description: "A responsive browser-based career management workspace built with React, HTML, CSS, and Vanilla JavaScript. CareerPilot helps students manage their skills, track learning progress, organize job applications, and monitor interview preparation through an interactive dashboard. It features account-specific demo workspaces, real-time dashboard metrics, search and status filters, CRUD operations, progress tracking, and customizable light and dark themes.",
         techStack: ["React", "JavaScript","HTML","CSS","Google Fonts"],
@@ -165,6 +165,19 @@ const PORTFOLIO_DATA = {
         image: "assets/images/project-4.png",
         githubUrl: "https://github.com/ShashankBajpai-LVAN/CareerPilot",
         liveUrl: "#",
+        featured: true
+      },
+      {
+        id: "project-5",
+        title: "Lyrical 3D – Immersive Music Visualizer",
+        tagline: "Where Music Meets Motion and 3D Typography",
+        description: "A cinematic 3D lyric video production project that transforms music into immersive visual experiences. Built with JavaScript, Three.js, and FFmpeg, it combines synchronized lyrics, audio-reactive animations, beat detection, and carefully choreographed 3D scenes to create high-quality vertical music videos with smooth transitions and dynamic typography.",
+        techStack: ["JavaScript", "Three.js", "FFmpeg", "Node.js", "HTML5", "CSS3", "Python"],
+        status: "Live & Fun",
+        statusColor: "#00E5FF",
+        image: "assets/images/project-5.png",
+        githubUrl: "https://github.com/ShashankBajpai-LVAN/Lyrical-3D",
+        liveUrl: "https://lyrical-snow.vercel.app/",
         featured: true
       }
     ]
