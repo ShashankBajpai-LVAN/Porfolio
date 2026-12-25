@@ -156,11 +156,11 @@ const PORTFOLIO_DATA = {
       },
       {
         id: "project-4",
-        title: "CareerPilot – Career Management Workspace",
+        title: "CareerPilot",
         tagline: "Your Career Journey, Organized in One Place",
         description: "A responsive browser-based career management workspace built with React, HTML, CSS, and Vanilla JavaScript. CareerPilot helps students manage their skills, track learning progress, organize job applications, and monitor interview preparation through an interactive dashboard. It features account-specific demo workspaces, real-time dashboard metrics, search and status filters, CRUD operations, progress tracking, and customizable light and dark themes.",
         techStack: ["React", "JavaScript","HTML","CSS","Google Fonts"],
-        status: "Just a Demo project which can be deploy",
+        status: "Simple Demo",
         statusColor: "#A78BFA", // Purple
         image: "assets/images/project-4.png",
         githubUrl: "https://github.com/ShashankBajpai-LVAN/CareerPilot",
