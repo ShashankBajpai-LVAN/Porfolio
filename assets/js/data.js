@@ -149,7 +149,7 @@ const PORTFOLIO_DATA = {
         techStack: ["Vanilla JS", "Three.js", "GSAP", "CSS3"],
         status: "Live & Evolving",
         statusColor: "#00E5FF", // Cyan
-        image: "assets/images/project-1.png",
+        image: "assets/images/project-3.png",
         githubUrl: "https://github.com/ShashankBajpai-LVAN/Porfolio/tree/main",
         liveUrl: "https://portfolio-shashankbajpai.vercel.app/",
         featured: true
